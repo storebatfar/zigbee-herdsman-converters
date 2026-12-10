@@ -1,5 +1,12 @@
 # Changelog
 
+## [26.141.1](https://github.com/Koenkk/zigbee-herdsman-converters/compare/v26.141.0...v26.141.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* restore node &gt;26.2 support in package.json ([#14120](https://github.com/Koenkk/zigbee-herdsman-converters/issues/14120)) ([3602110](https://github.com/Koenkk/zigbee-herdsman-converters/commit/3602110c7ac87dcf74a3b5091403547c3434f935))
+
 ## [26.141.0](https://github.com/Koenkk/zigbee-herdsman-converters/compare/v26.140.0...v26.141.0) (2026-12-09)
 
 
